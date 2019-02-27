@@ -9,4 +9,4 @@
 6. *Wireframes/flow*
 
 Appendix
-* [Timeframe pt-tech](appendix/timeframe.md)
+* [Timeframe pt-tech](https://github.com/iSirThijs/pt-tech/wiki/timeframe.md)
