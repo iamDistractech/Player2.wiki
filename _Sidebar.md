@@ -1,4 +1,4 @@
-0. [Home](home.md)
+0. [Home](https://github.com/iSirThijs/pt-tech/wiki/)
 1. Research
 	1. [Competitive Analysis](https://github.com/iSirThijs/pt-tech/wiki/1.1-Competitive-Analysis)
 	2. *Persona*
