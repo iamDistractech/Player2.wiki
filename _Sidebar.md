@@ -1,6 +1,8 @@
 0. [Home](https://github.com/iSirThijs/pt-tech/wiki/)
 1. Research
 	1. [Competitive Analysis](https://github.com/iSirThijs/pt-tech/wiki/1.1-Competitive-Analysis)
+		1. [Tinder](https://github.com/iSirThijs/pt-tech/wiki/1.1.1_tinder)
+		2. [Bumble](https://github.com/iSirThijs/pt-tech/wiki/1.1.2_bumble)
 	2. *Persona*
 2. *Concept*
 3. *Style Guide*
