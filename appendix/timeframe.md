@@ -9,25 +9,29 @@
 		- a small lookup on the target audience, price, USP, design/visual style and interactions
 	- [ ] Creating a Persona
 		-	based on a short survey and discussions in a Discord Server
+
+
+## Weekend
+*Saturday the 2nd of March  and Sunday the 3rd of March*
+
 - [ ] Concept creation
 	- [ ] defining User search and User actions
 	- [ ] Quick summary of the concept
 		- probably using a storyboard
 	- [ ] Defining a brand identity / style
-
-## Weekend
-*Saturday the 2nd of March  and Sunday the 3rd of March*
 - [ ] Creating Job Stories
-- [ ] Make a sitemap for the feature
-- [ ] Making Wireframes for feature
-- [ ] Start with static pages for feature
+
 
 ## Week 4
 *Monday the 4th til friday the 8th of march*
+### Deadlines
+* Tuesday 5/3: Front-end assingment and reading chapter 13 & 14
+* Friday 8/3: Static prototype for testing with peers
 
-Assignments pt-tech week 4!
-
-*to be added once handed out*
+### Task
+- [ ] Make a sitemap for the feature
+- [ ] Making Wireframes for feature
+- [ ] Start with static pages for feature
 
 ## Weekend
 *Saturday the 9th of March and Sunday the 10th of March*
