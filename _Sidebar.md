@@ -1,5 +1,5 @@
 0. [Home](https://github.com/iSirThijs/pt-tech/wiki/)
-1. [Research](https://github.com/iSirThijs/pt-tech/wiki/1_assignment)
+1. [Research](https://github.com/iSirThijs/pt-tech/wiki/1_research)
 	1. [Competitive Analysis](https://github.com/iSirThijs/pt-tech/wiki/1.1_Competitive_Analysis)
 		1. [Tinder](https://github.com/iSirThijs/pt-tech/wiki/1.1.1_tinder)
 		2. [Bumble](https://github.com/iSirThijs/pt-tech/wiki/1.1.2_bumble)
