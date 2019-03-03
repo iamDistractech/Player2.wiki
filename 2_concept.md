@@ -1,1 +1,1 @@
-# GamerFriends?
+# 2.0 Concept
