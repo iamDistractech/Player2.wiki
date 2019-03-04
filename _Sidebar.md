@@ -5,10 +5,9 @@
 		2. [Bumble](https://github.com/iSirThijs/pt-tech/wiki/1.1.2_bumble)
 	2. [User](https://github.com/iSirThijs/pt-tech/wiki/1.2_user)
 2. [Concept](https://github.com/iSirThijs/pt-tech/wiki/2_concept)
-3. *Style Guide*
-4. *Customer Journey*
-5. *Job Stories*
-6. *Wireframes/flow*
+	1. *Style Guide*
+3. [Job Stories](https://github.com/iSirThijs/pt-tech/wiki/3_jobstories)
+4. *Wireframes/flow*
 
 Appendix
 * [Timeframe pt-tech](https://github.com/iSirThijs/pt-tech/wiki/timeframe)

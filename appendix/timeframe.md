@@ -4,22 +4,22 @@
 *Monday 25th of february til friday the 1st of March*
 
 **Tasks**
-- [ ] Doing Research
-	- [ ] Competitor Analysis
+- [x] Doing Research
+	- [x] Competitor Analysis
 		- a small lookup on the target audience, price, USP, design/visual style and interactions
-	- [ ] Creating a Persona
+	- [x] Researching the user
 		-	based on a short survey and discussions in a Discord Server
 
 
 ## Weekend
 *Saturday the 2nd of March  and Sunday the 3rd of March*
 
-- [ ] Concept creation
-	- [ ] defining User search and User actions
-	- [ ] Quick summary of the concept
-		- probably using a storyboard
+- [x] Concept creation
+	- [x] defining User search and User actions
+	- [x] Quick summary of the concept
+		- ~~probably using a storyboard~~
 	- [ ] Defining a brand identity / style
-- [ ] Creating Job Stories
+- [x] Creating Job Stories
 
 
 ## Week 4
