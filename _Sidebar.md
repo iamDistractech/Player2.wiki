@@ -7,7 +7,7 @@
 2. [Concept](https://github.com/iSirThijs/pt-tech/wiki/2_concept)
 	1. *Style Guide*
 3. [Job Stories](https://github.com/iSirThijs/pt-tech/wiki/3_jobstories)
-4. *Wireframes/flow*
+4. [Wireframes](https://github.com/iSirThijs/pt-tech/wiki/4_wireframe)
 
 Appendix
 * [Timeframe pt-tech](https://github.com/iSirThijs/pt-tech/wiki/timeframe)
