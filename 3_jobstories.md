@@ -2,15 +2,16 @@
 
 When .. I want to ... So I can ...
 
-When i use a dating app, I want the app the be quick and easy to use so I can find a match quick.
-When I use a dating app, I want to be able to quickly register, so I can start finding a match in only a few minutes.
+* When i use a dating app, I want the app the be quick and easy to use so I can find a match quick.
+* When I use a dating app, I want to be able to quickly register, so I can start finding a match in only a few minutes.
 
 ## Profile page
 * When I'm on a dating app, I want to create a profile page, so I can present my self to a match.
 	* When I create a profile, I want to set(or edit) my gender, so people know how I identify.
 	* When I create a profile, I want to upload a profile picture, so I can let match see what I look like.
-	* When I create a profile, I want to add(and edit) the games I play, so matches know what games I like to play.
+	* **When I create a profile, I want to add(and edit) the games I play, so matches know what games I like to play.**
 		* When I added games to my profile, I want to mark(and unmark) some as my absolute favorite, so matches know what my favorites are.
+		* When I want to add games to my profile, I want to import this from somewhere, so I don't have to manually add all my games.
 	* When I create a profile, I want to write(and edit) a personal message, so I can briefly introduce myself.
 	* When I create a profile, I want to add(and edit) some other interests besides gaming, so I matches know my other interests.
 
