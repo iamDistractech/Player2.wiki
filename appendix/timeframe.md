@@ -37,7 +37,7 @@
 - [ ] [Start with static pages for feature](https://github.com/iSirThijs/pt-tech/issues/4)
 
 ### Issues
-- [ ] [Survey Results](https://github.com/iSirThijs/pt-tech/issues/1): Summary on the survey
+- [x] [Survey Results](https://github.com/iSirThijs/pt-tech/issues/1): Summary on the survey
 - [ ] [Job Stories](https://github.com/iSirThijs/pt-tech/issues/2): Rework the matching process and unlocking
 
 ## Weekend
