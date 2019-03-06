@@ -30,7 +30,7 @@
 * [ ] Friday 8/3: Static prototype for testing with peers
 
 ### Task
-- [ ] [Branding research ](https://github.com/iSirThijs/pt-tech/issues/3)
+- [x] [Branding research ](https://github.com/iSirThijs/pt-tech/issues/3)
 - [ ] Defining a brand identity /style
 - [ ] Make a sitemap for the feature
 - [ ] Making wireframes for feature
@@ -38,7 +38,7 @@
 
 ### Issues
 - [x] [Survey Results](https://github.com/iSirThijs/pt-tech/issues/1): Summary on the survey
-- [ ] [Job Stories](https://github.com/iSirThijs/pt-tech/issues/2): Rework the matching process and unlocking
+- [x] [Job Stories](https://github.com/iSirThijs/pt-tech/issues/2): Rework the matching process and unlocking
 
 ## Weekend
 *Saturday the 9th of March and Sunday the 10th of March*

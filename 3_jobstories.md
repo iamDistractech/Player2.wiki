@@ -23,7 +23,8 @@ When .. I want to ... So I can ...
 		* When setting my gender preferences, I want to set it to woman, so I can find matches with women.
 		* When setting my gender preferences, I want to set it to both, so I can find matches with men and women.
 	* When I'm searching for a match, I want to set my age preferences, so I can find matching in a certain age range.
-	* When I'm searching for a match,
+
+
 
 ## Chatting
 * When I have a match, I want to chat with my match, so we can get to know each other better.
