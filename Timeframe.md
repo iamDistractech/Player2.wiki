@@ -31,9 +31,9 @@
 
 ### Task
 - [x] [Branding research ](https://github.com/iSirThijs/pt-tech/issues/3)
-- [ ] Defining a brand identity /style
-- [ ] Make a sitemap for the feature
-- [ ] Making wireframes for feature
+- [x] Defining a brand identity /style
+- [x] Make a sitemap for the feature
+- [x] Making wireframes for feature
 - [ ] [Start with static pages for feature](https://github.com/iSirThijs/pt-tech/issues/4)
 
 ### Issues
