@@ -9,6 +9,12 @@ Blok tech consists of the subjects:
 * [Frontend](https://github.com/cmda-bt/be-course-18-19)
 * [Backend](https://github.com/cmda-bt/fe-course-18-19)
 
+![Screens1](images/fp2home.png)
+
+![Screens2](images/fp2search.png)
+
+![Screens3](images/fp2games.png)
+
 # Project Tech assignment
 From the [project tech repository](https://github.com/cmda-bt/pt-course-18-19):
 >In Project Tech you'll build a dynamic prototype of a web application. In different roles you take a well-argued position on, among other things, the privacy and security aspects of the application. You'll also learn to navigate the command line, version control with Git & GitHub and make sure code style is consistent.
