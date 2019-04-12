@@ -19,7 +19,7 @@ The web application is a dating app to find a serious relationship. For my proje
 * Matching people according to game genres
 * Finding new friends to play with in addition to dating
 
-The first step in have this general idea is some research. After that I will have enough information to flesh out a concept to create the first prototypes with. 
+The first step in have this general idea is some research. After that I will have enough information to flesh out a concept to create the first prototypes with.
 
 ## Timeframe
 A general timeframe can be found in the appendix
