@@ -13,3 +13,5 @@
 
 Appendix
 * [Timeframe pt-tech](https://github.com/iSirThijs/pt-tech/wiki/timeframe)
+* [Boilerplate](https://github.com/iSirThijs/pt-tech/wiki/boilerplate)
+* [Datamodel](https://github.com/iSirThijs/pt-tech/wiki/datamodel)
